@@ -1,5 +1,15 @@
 # 💧 Water Outage Reporting Board
 
+## Project Stages
+
+| Stage | Branch / Tag | Location | Stack |
+|---|---|---|---|
+| **Assignment 1** | Tag `assignment-1-final` | Historical commit | Client-only HTML5, CSS3, Vanilla JS |
+| **Assignment 2** | Branch `assignment-2`, Tag `assignment-2-final` | Root (`public/`, `src/`, `database/`) | PHP 8.5, PDO/SQLite, Fetch API (SnapDeploy) |
+| **Assignment 3** | Branch `assignment-3` | [`assignment3-mern/`](assignment3-mern/README.md) | MongoDB, Express, React 18, Node.js (MERN) |
+
+---
+
 **Web Engineering — Assignment 2: PHP, PDO/SQLite & Fetch Application**  
 **Assigned Project Idea:** #23, Water Outage Reporting Board
 
