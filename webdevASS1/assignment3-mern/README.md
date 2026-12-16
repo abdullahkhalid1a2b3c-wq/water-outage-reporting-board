@@ -4,6 +4,12 @@
 **Assigned Project Idea:** #23, Water Outage Reporting Board  
 **Git Branch:** `assignment-3` (`assignment-1-final` and `assignment-2-final` tags preserved)
 
+## Live Deployment
+- **Frontend (React + Vite on Vercel):** https://water-outage-board-mern.vercel.app
+- **Backend API (Express on Vercel):** https://water-outage-board-api.vercel.app
+- **Health Check:** https://water-outage-board-api.vercel.app/api/health
+- **GitHub Repository:** https://github.com/abdullahkhalid1a2b3c-wq/water-outage-reporting-board
+
 > **Deployed URLs (fill after cloud deploy):**  
 > - **Frontend (Vercel):** `https://<your-vercel-app>.vercel.app` (pending cloud deploy)  
 > - **Backend API (Render):** `https://<your-render-api>.onrender.com` (pending cloud deploy)
