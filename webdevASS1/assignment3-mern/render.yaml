@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: water-outage-board-api
+    env: node
+    rootDir: assignment3-mern/server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRY
+        value: 2h
+      - key: CLIENT_ORIGIN
+        sync: false

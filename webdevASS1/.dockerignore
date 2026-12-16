@@ -1,2 +1,4 @@
 .git
 database/*.sqlite
+node_modules
+assignment3-mern
